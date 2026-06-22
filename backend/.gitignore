@@ -1,0 +1,14 @@
+(# Backend sensitive files)
+node_modules/
+logs/
+*.log
+dist/
+build/
+.env
+.env.*
+uploads/
+certificates/
+.DS_Store
+.vscode/
+.idea/
+

@@ -1,0 +1,27 @@
+(# Ignore environment files and sensitive config)
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+
+# Node and build artifacts
+node_modules/
+**/node_modules/
+dist/
+build/
+coverage/
+logs/
+*.log
+
+# Uploaded and generated artifacts
+uploads/
+uploads/**
+certificates/
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
+
